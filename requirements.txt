@@ -1,0 +1,9 @@
+torch
+sentencepiece
+
+
+# start_word = "This"
+# start_idx = torch.tensor([[word2idx[start_word]]], device=device)
+# out = model.generate(start_idx, max_new_tokens=20)[0].tolist()
+# print("Generated text:")
+# print(" ".join(idx2word[i] for i in out))
